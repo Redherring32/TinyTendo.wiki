@@ -1,1 +1,1 @@
-Welcome to the TinyTendo wiki!
+[Chip Trimming Guide](https://github.com/Redherring32/TinyTendo/wiki/Chip-Trimming-Guide)
