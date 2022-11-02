@@ -20,10 +20,10 @@ I am not responsible for any damage at all done to you or your hardware, follow 
 
 
 
-## GUIDE:
+# GUIDE:
 
 
-**STEP 1:**
+## **STEP 1:**
 
 In order to trim the chips, the first step is to remove the leads, this is done by first cutting the majority of them off with a rotary tool cutting wheel, and then filing the remainder off until they are flush with the edge of the package.
 
@@ -44,7 +44,7 @@ This will result in something looking like this:
 ![Cut Chip](https://i.imgur.com/reGC3Xgm.jpg)
 
 
-**STEP 2:**
+## **STEP 2:**
 The next step is the the most time consuming part, and requires a great deal of care to do properly.
 The package of the chip must be ground away from the bottom to expose the leadframe and die. This is done using a rotary tool sanding drum.
 
