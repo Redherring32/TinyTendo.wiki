@@ -1,19 +1,14 @@
-### UNDER CONSTRUCTION, GUIDE NOT DONE
-
-
-
-
 **Chip Trimming Guide**
 
 The following guide will cover every step of the chip trimming process as best as possible, while also going over the various caveats, complications and best practices. It will also go over the best workflow and order of operations.
 While any chip with a leadframe can be trimmed in roughly the same manner/using the same steps, this guide is specifically geared towards NES chips in particular which are DIP40.
 
-**DISCLAIMER**
+# **DISCLAIMER**
 Trimming the chips required for TinyTendo is a risky, delicate and tedious process, and can result in irreparable damage to your hardware (chips), and due to the use of power tools, injury could occur if not done properly.
 I am not responsible for any damage at all done to you or your hardware, follow this guide at your own risk.
  
 
-**REQUIREMENTS**
+# **REQUIREMENTS**
 * Eye, and lung protection
 * Rotary Tool (Dremel)
 * Diamond rotary tool cutting wheel
@@ -51,4 +46,22 @@ This will result in something looking like this:
 
 **STEP 2:**
 The next step is the the most time consuming part, and requires a great deal of care to do properly.
-The package of the chip must be ground away from the bottom to expose the leadframe and die
+The package of the chip must be ground away from the bottom to expose the leadframe and die. This is done using a rotary tool sanding drum.
+
+While grinding away the package, the first internal feature you will encounter is the die pad, this is what the silicon die is attached to within the chip. When you reach this pad, it is recommended to focus your attention to sanding the surrounding areas to expose the leadframe, and remove the die pad after the rest is exposed. This helps prevent damage to the die.
+
+
+The die pad will look like this:
+
+
+![Die Pad](https://i.imgur.com/vOlS8MXl.jpg)
+
+
+(*The die pad is removed in the following photo, but should not be removed yet for you, it was removed due to the way the chip was prepared for the guide photos*)
+
+ 
+![Sanding the Chip](https://i.imgur.com/hxSIMGfl.jpg)
+
+The result should look like this: 
+
+![Ground Chip](https://i.imgur.com/0HOCZJpl.jpg)
