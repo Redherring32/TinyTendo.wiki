@@ -22,10 +22,7 @@ I am not responsible for any damage at all done to you or your hardware, follow 
 
 
 
-# GUIDE:
-
-
-## **STEP 1:**
+## **STEP 1 Remove leads**
 
 In order to trim the chips, the first step is to remove the leads, this is done by first cutting the majority of them off with a rotary tool cutting wheel, and then filing the remainder off until they are flush with the edge of the package.
 
@@ -46,7 +43,7 @@ This will result in something looking like this:
 ![Cut Chip](https://i.imgur.com/reGC3Xgm.jpg)
 
 
-## **STEP 2:**
+## **STEP 2 Grind Package**
 The next step is the the most time consuming part, and requires a great deal of care to do properly.
 The package of the chip must be ground away from the bottom to expose the leadframe and die. This is done using a rotary tool sanding drum.
 
@@ -70,7 +67,7 @@ The result should look like this:
 
 
 
-## **STEP 3:**
+## **STEP 3A Mark Cut Line**
 
 The 3rd and final step is to cut the now ground down chip down to size, this is perhaps the easiest step to mess up and the most complex so it needs quite a bit of explanation.
 Firstly there are complications in measuring/marking the cut line for trimming the chip.
@@ -90,7 +87,7 @@ The dimensions of the leadframe opening on your chip may be different than the c
 Next we need to cut the chip down to size, this is the point of no return so to speak.
 If this is not done correctly the chip will be dead. If the chip is too large, it will not fit or may not line up with the motherboard footprint, too small and you could break the wirebonds and kill the chip.
 
-### **IMPORTANT**
+**IMPORTANT**
 
 The chip should be *exactly* 10x10mm, and ideally no bigger and no smaller, however up to 10.2mm *should* line up.
 You must follow the diagrams shown previously to determine your cut line, but substitute the measurements with your own that match the chip you have.
@@ -100,7 +97,7 @@ The following image shows the "keepout" area, above all else you must not cut cu
 ![Keepout](https://i.imgur.com/DunS2kZl.png)
 
 
-### **CUTTING:**
+### **STEP 3B Cut Chip**
 
 
 To cut the chip, we will use a cutting wheel to remove excess material from the chip.
