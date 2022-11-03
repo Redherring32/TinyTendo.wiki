@@ -30,7 +30,7 @@ In order to trim the chips, the first step is to remove the leads, this is done 
 
 
 
-When Finished with this step, the chip should look like this:
+When finished with this step, the chip should look like this:
 
 
 ![Chip with Trimmed Leads](https://i.imgur.com/ott6LrUl.jpg)
