@@ -11,8 +11,10 @@ I am not responsible for any damage at all done to you or your hardware, follow 
 # **REQUIREMENTS**
 * Eye, and lung protection
 * Rotary Tool (Dremel)
+* Flex wand for rotary tool (Optional, but highly recommended)
 * Diamond rotary tool cutting wheel
 * Rotary tool sanding drum bit, with fine grit sandpaper (600 grit at least is preferable)
+* Sandpaper (320 at least is recommended)
 * Calipers (Preferably digital)
 * Sharp marking tool (An exacto/craft knife was used in this guide)
 * Straight edge (can be a ruler)
@@ -83,3 +85,58 @@ The dimensions of the leadframe opening on your chip may be different than the c
 
 ![Measurement Diagram 1](https://i.imgur.com/5uE1kLi.png)
 ![Measurement Diagram 2](https://i.imgur.com/GCzip7L.png)
+
+
+Next we need to cut the chip down to size, this is the point of no return so to speak.
+If this is not done correctly the chip will be dead. If the chip is too large, it will not fit or may not line up with the motherboard footprint, too small and you could break the wirebonds and kill the chip.
+
+### **IMPORTANT**
+
+The chip should be *exactly* 10x10mm, and ideally no bigger and no smaller, however up to 10.2mm *should* line up.
+You must follow the diagrams shown previously to determine your cut line, but substitute the measurements with your own that match the chip you have.
+The following image shows the "keepout" area, above all else you must not cut cut/sand to this point, as you WILL sever the wirebonds and KILL the chip:
+
+
+![Keepout](https://i.imgur.com/DunS2kZl.png)
+
+
+### **CUTTING:**
+
+
+To cut the chip, we will use a cutting wheel to remove excess material from the chip.
+It is highly recommended that you cut *away* from the line, and work your way in with sandpaper after, as it will help prevent cutting off too much material.
+The ideal workflow is to cut one of the ends first, repeat for the other end, then to use the face of the cutting wheel to grind inwards towards the line for the edges. (You may also use this technique to grind close inwards close to the other lines to reduce hand sanding time later, but you must be careful)
+You must also be mindful of the direction the cutting wheel is spinning at all times during this process, if upward force is applied to the leadframe leads, they could peel out and kill the chip. When cutting, the direction of the wheel rotation must always run either parallel to the leadframe, or apply downward force to it, this is incredibly important to keep track of.
+
+
+Cut end:
+
+
+![Cut End](https://i.imgur.com/fx2xPzCl.jpg)
+
+
+Repeat for other side:
+
+
+![Repeat for other end](https://i.imgur.com/EpLi0w7l.jpg)
+
+
+Grind edges:
+
+
+![Grind Edges](https://i.imgur.com/AyrqXH1l.jpg)
+
+
+Once this is complete, we are almost done.
+All that is left to do is to manually hand sand the edges of the now cut chip until it is 10x10mm.
+Make sure to frequently measure with calipers in order to make sure ou have sanded enough, and haven't sanded too much.
+It is also recommended to visually check whether the chip lines up with the motherboard footprint on all sides frequently.
+
+When all is said and done, the final chips should look like this:
+
+
+![Final Chips 1](https://i.imgur.com/xcn2y6Kl.jpg)
+![Final Chips 2](https://i.imgur.com/Inx0jDNl.jpg)
+![Final Chip Soldered](https://i.imgur.com/THTSkp9l.jpg)
+
+Your chip(s) are now ready for mounting onto your motherboard, have fun playing all the LJN NES titles you could ever dream of while on the go!
