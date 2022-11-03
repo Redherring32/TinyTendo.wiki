@@ -101,7 +101,7 @@ The following image shows the "keepout" area, above all else you must not cut cu
 
 
 To cut the chip, we will use a cutting wheel to remove excess material from the chip.
-It is highly recommended that you cut *away* from the line, and work your way in with sandpaper after, as it will help prevent cutting off too much material.
+It is highly recommended that you cut **away** from the line, and work your way in with sandpaper after, as it will help prevent cutting off too much material.
 The ideal workflow is to cut one of the ends first, repeat for the other end, then to use the face of the cutting wheel to grind inwards towards the line for the edges. (You may also use this technique to grind close inwards close to the other lines to reduce hand sanding time later, but you must be careful)
 You must also be mindful of the direction the cutting wheel is spinning at all times during this process, if upward force is applied to the leadframe leads, they could peel out and kill the chip. When cutting, the direction of the wheel rotation must always run either parallel to the leadframe, or apply downward force to it, this is incredibly important to keep track of.
 
