@@ -126,7 +126,7 @@ Grind edges:
 
 Once this is complete, we are almost done.
 All that is left to do is to manually hand sand the edges of the now cut chip until it is 10x10mm.
-Make sure to frequently measure with calipers in order to make sure ou have sanded enough, and haven't sanded too much.
+Make sure to frequently measure with calipers in order to make sure you have sanded enough, and haven't sanded too much.
 It is also recommended to visually check whether the chip lines up with the motherboard footprint on all sides frequently.
 
 When all is said and done, the final chips should look like this:
