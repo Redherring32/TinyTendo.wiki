@@ -35,7 +35,7 @@ When Finished with this step, the chip should look like this:
 
 ![Chip with Trimmed Leads](https://i.imgur.com/ott6LrUl.jpg)
 
-Optionally, to reduce the time required to complete the next step you can cut 18.75mm off of each end of the chip.
+Optionally, to reduce the time required to complete the next step you can cut 15mm off of each end of the chip. (This will leave you with less to hold into when cutting, though.)
 This will result in something looking like this:
 
 ![Marking Cut Line](https://i.imgur.com/R2fBgKRm.jpg)
