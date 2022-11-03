@@ -65,3 +65,21 @@ The die pad will look like this:
 The result should look like this: 
 
 ![Ground Chip](https://i.imgur.com/0HOCZJpl.jpg)
+
+
+
+## **STEP 3:**
+
+The 3rd and final step is to cut the now ground down chip down to size, this is perhaps the easiest step to mess up and the most complex so it needs quite a bit of explanation.
+Firstly there are complications in measuring/marking the cut line for trimming the chip.
+
+The first complication is that due to manufacturing inaccuracies the external dimensions of the chip can vary by as much as +/- 0.3mm in any or all of the 3 dimensions, this means you cannot mark the cut line from the external dimensions.
+Additionally, the silicon die can also vary in placement within the chip by some amount in any of the 3 dimensions, this means you cannot mark the cut line by referencing the die.
+
+The only method of measuring/marking the cut line is by referencing the leadframe ends, or more specifically the opening in the leadframe.
+This is why we ground the chip before cutting, as we cannot cut the chip without being able to see the leadframe.
+The dimensions of the leadframe opening on your chip may be different than the chip shown, but the measurements for my chip are shown below:
+
+
+![Measurement Diagram 1](https://i.imgur.com/5uE1kLi.png)
+![Measurement Diagram 2](https://i.imgur.com/GCzip7L.png)
