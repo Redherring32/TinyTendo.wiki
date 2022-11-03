@@ -136,4 +136,8 @@ When all is said and done, the final chips should look like this:
 ![Final Chips 2](https://i.imgur.com/Inx0jDNl.jpg)
 ![Final Chip Soldered](https://i.imgur.com/THTSkp9l.jpg)
 
-Your chip(s) are now ready for mounting onto your motherboard, have fun playing all the LJN NES titles you could ever dream of while on the go!
+The chip(s) are now ready to be soldered onto the TinyTendo motherboard.
+The process to do so is identical to that of soldering a standard QFN package, as such I don't feel it needs additional explanation. 
+
+
+Have fun playing all the LJN NES titles you could ever dream of while on the go!
