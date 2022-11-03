@@ -9,13 +9,13 @@ I am not responsible for any damage at all done to you or your hardware, follow 
  
 
 # **REQUIREMENTS**
-* Eye, and lung protection
+* Eye, and respiratory protection
 * Rotary Tool (Dremel)
-* Flex wand for rotary tool (Optional, but highly recommended)
+* Flex wand for rotary tool (**Optional**, but highly recommended)
 * Diamond rotary tool cutting wheel
 * Rotary tool sanding drum bit, with fine grit sandpaper (600 grit at least is preferable)
 * Sandpaper (320 at least is recommended)
-* Calipers (Preferably digital)
+* Caliper (Preferably digital)
 * Sharp marking tool (An exacto/craft knife was used in this guide)
 * Straight edge (can be a ruler)
 
