@@ -1,10 +1,10 @@
 **Chip Trimming Guide**
 
-The following guide will cover every step of the chip trimming process as best as possible, while also going over the various caveats, complications and best practices. It will also go over the best workflow and order of operations.
+The following guide will cover every step of the chip trimming process as best as possible, while also going over the various caveats, complications, and best practices. It will also go over the best workflow and order of operations.
 While any chip with a leadframe can be trimmed in roughly the same manner/using the same steps, this guide is specifically geared towards NES chips in particular which are DIP40.
 
 # **DISCLAIMER**
-Trimming the chips required for TinyTendo is a risky, delicate and tedious process, and can result in irreparable damage to your hardware (chips), and due to the use of power tools, injury could occur if not done properly.
+Trimming the chips required for TinyTendo is a risky, delicate, and tedious process, and can result in irreparable damage to your hardware (chips), and due to the use of power tools, injury could occur if not done properly.
 I am not responsible for any damage at all done to you or your hardware, follow this guide at your own risk.
  
 
