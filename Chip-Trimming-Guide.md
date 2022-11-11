@@ -44,7 +44,7 @@ This will result in something looking like this:
 
 
 ## **STEP 2 Grind Package**
-The next step is the the most time consuming part, and requires a great deal of care to do properly.
+The next step is the most time consuming part, and requires a great deal of care to do properly.
 The package of the chip must be ground away from the bottom to expose the leadframe and die. This is done using a rotary tool sanding drum.
 
 While grinding away the package, the first internal feature you will encounter is the die pad, this is what the silicon die is attached to within the chip. When you reach this pad, it is recommended to focus your attention to sanding the surrounding areas to expose the leadframe, and remove the die pad after the rest is exposed. This helps prevent damage to the die.
